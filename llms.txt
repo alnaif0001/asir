@@ -1,0 +1,59 @@
+# أشياء لا تعرفها عن عسير
+
+> دليل مستقل عن عسير في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ المكان.
+
+- الإعداد: نايف الدريويش (Naif Alduraywish)
+- اللغة: العربية
+- دليل مستقل، لا يمثّل أي جهة رسمية
+- آخر مراجعة: 2026-12-29
+- بيانات الأماكن بصيغة JSON: https://asir.naifalduraywish.com/places.json
+- عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
+
+## أسئلة وأجوبتها
+- [أبها في يوم واحد](https://asir.naifalduraywish.com/abha-one-day.html): كلها داخل المدينة، وأغلبها على القدمين.
+- [أبها 3 أيام](https://asir.naifalduraywish.com/abha-three-days.html): من وسط المدينة إلى 3,000 متر، ثم إلى تهامة.
+- [أسعار وأوقات الأماكن السياحية في أبها وعسير](https://asir.naifalduraywish.com/prices-hours.html): كل سعر ومعه تاريخه، وما لم نجده كتبناه كذلك.
+- [وين أفطر في أبها؟](https://asir.naifalduraywish.com/breakfast.html): من خبز التنور إلى العريكة بالسمن والعسل.
+- [مطاعم شعبية في أبها](https://asir.naifalduraywish.com/asiri-food.html): وين تروح، ووش تطلب، ووش معنى كل اسم في القائمة.
+- [كافيهات أبها](https://asir.naifalduraywish.com/cafes.html): اختر على حسب اللي تبيه: جبل، أو جمر، أو هدوء.
+- [أبها بالليل](https://asir.naifalduraywish.com/abha-night.html): المشي أول، ثم الإطلالة، ثم العشاء.
+- [أماكن للأطفال والعوائل في أبها وخميس مشيط](https://asir.naifalduraywish.com/kids.html): مشاوير قصيرة، ومساحة للركض، وخطة للمطر.
+- [أفضل وقت لزيارة أبها وعسير](https://asir.naifalduraywish.com/best-time.html): منطقة فيها جوّان: برد فوق، ودفا تحت، في اليوم نفسه.
+- [كم تبعد الأماكن عن أبها؟](https://asir.naifalduraywish.com/getting-around.html): منطقة تحتاج سيارة، وعقباتها تحتاج نهارًا وصبرًا.
+- [وش تشتري من أبها؟](https://asir.naifalduraywish.com/gifts.html): أكل من الجبل، وشغل يد، وعطر يلبسونه على الرأس.
+- [القط العسيري](https://asir.naifalduraywish.com/al-qatt.html): خطوط وألوان تعلمتها البنت من أمها، ووصلت إلى نيويورك.
+
+## معالم
+- [قرية رجال ألمع](https://asir.naifalduraywish.com/rijal-almaa.html): نحو 60 قصرًا من الحجر، وكل دور فيها بيت مستقل.
+- [السودة في أبها](https://asir.naifalduraywish.com/soudah.html): غابة عرعر على حافة الجرف، والضباب يدخلها حتى في يوليو.
+- [الحبلة في عسير](https://asir.naifalduraywish.com/habala.html): قرية كان بابها حبلًا، والهاوية تحتها والجدار فوقها.
+- [سوق الثلاثاء في أبها](https://asir.naifalduraywish.com/tuesday-market.html): سوق عمره نحو 200 سنة، ورجع بشكل جديد هذا الشتاء.
+- [أبها القديمة مشيًا](https://asir.naifalduraywish.com/old-abha.html): أربعة أماكن بين الطين والحجر والرسم، وكلها حول الوادي.
+- [قلاع أبها](https://asir.naifalduraywish.com/abha-forts.html): كل قلعة على تلها، وكل واحدة تراقب طريقًا.
+- [الجبل الأخضر وبحيرة السد في أبها](https://asir.naifalduraywish.com/green-mountain.html): جبل يضيء بالليل، وماء تعيش فيه الطيور وسط المدينة.
+- [النماص وتنومة](https://asir.naifalduraywish.com/namas-tanomah.html): ممشى على حافة السحاب، وقصور حجر، وجبال لها أسماء.
+- [قرى عسير الحجرية](https://asir.naifalduraywish.com/stone-villages.html): ممرات تحت البيوت، وآبار في الصخر، وسطح واحد لقرية كاملة.
+- [خميس مشيط وأحد رفيدة](https://asir.naifalduraywish.com/khamis-mushait.html): مدينة قوافل قديمة تحت التراب، وجنبها مدينة حنيذ وعريكة.
+- [شواطئ عسير](https://asir.naifalduraywish.com/asir-coast.html): كثير يحسب عسير جبالًا، ولها بحر وجزيرة بركانية.
+- [محايل عسير](https://asir.naifalduraywish.com/muhayil.html): وجهة الشتاء لأهل السراة: سوق وحنيذ وسماء دافئة.
+
+## فصول الدليل
+- [الرئيسية](https://asir.naifalduraywish.com/): واجهة الدليل وفهرس الفصول
+- [أسئلة عن عسير](https://asir.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
+- [معالم عسير](https://asir.naifalduraywish.com/landmarks.html): 26 معلمًا بمواقعها
+- [الجبل والبحر](https://asir.naifalduraywish.com/nature.html): الغابة والطير والضباب والساحل
+- [وين تاكل وتتقهوى](https://asir.naifalduraywish.com/eat.html): 56 مكانًا للأكل والقهوة
+- [السفرة العسيرية](https://asir.naifalduraywish.com/food.html): 17 صنفًا ومكوناتها
+- [القط والعادات](https://asir.naifalduraywish.com/people.html): الحرف والرقصات والكلمات
+- [الحكاية](https://asir.naifalduraywish.com/story.html): 25 محطة وصور قديمة
+- [الأرض والأثر](https://asir.naifalduraywish.com/history.html): الجيولوجيا والنقوش والقصبات
+- [أشياء لا تعرفها](https://asir.naifalduraywish.com/secrets.html): 25 معلومة قصيرة
+- [عسير بالأرقام](https://asir.naifalduraywish.com/numbers.html): 12 رقمًا بمصادرها
+- [المسارات](https://asir.naifalduraywish.com/routes.html): خمس خطط بالساعات
+- [الجديد والفعاليات](https://asir.naifalduraywish.com/new.html): وش يصير الآن وقريبًا
+- [المجتمع](https://asir.naifalduraywish.com/society.html): الفن والأدب والرياضة
+- [وش تاخذ معك](https://asir.naifalduraywish.com/products.html): 18 منتجًا ومن يصنعها
+- [قبل ما تجي](https://asir.naifalduraywish.com/before.html): 12 نصيحة قبل السفر
+- [رحلتك](https://asir.naifalduraywish.com/trip.html): خطة على مقاسك
+- [الجولة](https://asir.naifalduraywish.com/tour.html): مجسم الأرض بارتفاعها
+- [عن الدليل](https://asir.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور

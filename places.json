@@ -1,0 +1,774 @@
+{
+ "city": "عسير",
+ "updated": "2026-12-29",
+ "source": "https://asir.naifalduraywish.com/",
+ "language": "ar",
+ "places": [
+  {
+   "id": "rijal",
+   "name": "قرية رُجال في رجال ألمع",
+   "area": "رجال ألمع، 45 كم غرب أبها",
+   "about": "عمارة سكنية من الحجر، كل دور لعائلة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%B1%D9%8F%D8%AC%D8%A7%D9%84%20%D9%81%D9%8A%20%D8%B1%D8%AC%D8%A7%D9%84%20%D8%A3%D9%84%D9%85%D8%B9%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/rijal-almaa.html",
+   "note": "التذكرة 20 ريالًا وتشمل القرية والمتحف بحسب زيارة منشورة في يونيو 2026. والساعات من 9 صباحًا إلى 6 مساءً بحسب خبر في أغسطس 2025",
+   "geo": [
+    18.2125,
+    42.2736
+   ]
+  },
+  {
+   "id": "muftaha",
+   "name": "قرية المفتاحة",
+   "area": "وسط أبها، جنب سوق الثلاثاء",
+   "about": "حي قديم صار قرية للرسم",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%81%D8%AA%D8%A7%D8%AD%D8%A9%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/old-abha.html",
+   "geo": [
+    18.2135,
+    42.5005
+   ]
+  },
+  {
+   "id": "souq-thulatha",
+   "name": "سوق الثلاثاء",
+   "area": "حي المفتاحة، أبها",
+   "about": "رجع السوق في ديسمبر 2026 بعد التطوير، وعمره نحو 200 سنة. دوّر فيه على السمن والعسل والحبوب ومنتجات الألبان من أهل المنطقة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1%20%D8%A3%D8%A8%D9%87%D8%A7",
+   "page": "https://asir.naifalduraywish.com/tuesday-market.html"
+  },
+  {
+   "id": "shada",
+   "name": "قصر شدا",
+   "area": "وسط أبها، قرب مبنى الإمارة",
+   "about": "جداره في الدور الأرضي أسمك من متر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%B4%D8%AF%D8%A7%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/old-abha.html",
+   "geo": [
+    18.2165,
+    42.5035
+   ]
+  },
+  {
+   "id": "basta",
+   "name": "حي البسطة وجسر القابل",
+   "area": "ضفة وادي أبها",
+   "about": "من أقدم أحياء أبها، ومعه جسره",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%8A%20%D8%A7%D9%84%D8%A8%D8%B3%D8%B7%D8%A9%20%D9%88%D8%AC%D8%B3%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D8%A8%D9%84%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/old-abha.html",
+   "geo": [
+    18.220318,
+    42.497993
+   ]
+  },
+  {
+   "id": "nusb",
+   "name": "حي النصب ومسجده",
+   "area": "خلف حي مناظر، يطل على وادي أبها",
+   "about": "مسجد من 1101هـ وسط بيوت طين مرممة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%8A%20%D8%A7%D9%84%D9%86%D8%B5%D8%A8%20%D9%88%D9%85%D8%B3%D8%AC%D8%AF%D9%87%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/old-abha.html",
+   "geo": [
+    18.219,
+    42.4985
+   ]
+  },
+  {
+   "id": "shamsan",
+   "name": "قلعة شمسان",
+   "area": "شمال شرق أبها",
+   "about": "شكلها ملتوي لأن الجبل ملتوي",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%B9%D8%A9%20%D8%B4%D9%85%D8%B3%D8%A7%D9%86%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/abha-forts.html",
+   "geo": [
+    18.2252,
+    42.5034
+   ]
+  },
+  {
+   "id": "dhirah",
+   "name": "الجبل الأخضر (جبل ذرة) وأبو خيال",
+   "area": "وسط أبها",
+   "about": "أخضر بالنهار من المدرجات وبالليل من الإضاءة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%AC%D8%A8%D9%84%20%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1%20%28%D8%AC%D8%A8%D9%84%20%D8%B0%D8%B1%D8%A9%29%20%D9%88%D8%A3%D8%A8%D9%88%20%D8%AE%D9%8A%D8%A7%D9%84%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/green-mountain.html",
+   "geo": [
+    18.2095,
+    42.506
+   ]
+  },
+  {
+   "id": "art-street",
+   "name": "شارع الفن",
+   "area": "وسط أبها",
+   "about": "ممشى الليل في صيف أبها",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D9%81%D9%86%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/abha-night.html",
+   "geo": [
+    18.2125,
+    42.4965
+   ]
+  },
+  {
+   "id": "dam-lake",
+   "name": "بحيرة سد أبها",
+   "area": "غرب وسط أبها",
+   "about": "ماء وطيور وسط المدينة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9%20%D8%B3%D8%AF%20%D8%A3%D8%A8%D9%87%D8%A7%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/green-mountain.html",
+   "geo": [
+    18.21265,
+    42.486683
+   ]
+  },
+  {
+   "id": "soudah",
+   "name": "السودة",
+   "area": "25 كم غرب أبها",
+   "about": "3,015 مترًا فوق البحر، والورشة شغالة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A9%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/soudah.html",
+   "note": "مشروع قمم السودة تحت التطوير، وبعض المواقع قد تكون مغلقة. لم نجد قائمة رسمية بالمفتوح والمغلق",
+   "geo": [
+    18.268,
+    42.364
+   ]
+  },
+  {
+   "id": "abu-sarrah",
+   "name": "قصور آل أبو سراح",
+   "area": "قرية العزيزة، مركز السودة",
+   "about": "قصور من ستة أدوار على مرتفعات السودة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D9%88%D8%B1%20%D8%A2%D9%84%20%D8%A3%D8%A8%D9%88%20%D8%B3%D8%B1%D8%A7%D8%AD%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/soudah.html",
+   "note": "كانت مفتوحة في صيف 2025، ولم نجد ساعات منشورة لغير الموسم",
+   "geo": [
+    18.255,
+    42.4
+   ]
+  },
+  {
+   "id": "raydah",
+   "name": "محمية جرف ريدة",
+   "area": "20 كم غرب أبها",
+   "about": "جرف واحد فيه 9 طيور ما تعيش إلا في الجزيرة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%AC%D8%B1%D9%81%20%D8%B1%D9%8A%D8%AF%D8%A9%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/soudah.html",
+   "geo": [
+    18.2,
+    42.4
+   ]
+  },
+  {
+   "id": "tabab",
+   "name": "قلاع أبو نقطة في طبب",
+   "area": "طبب، 25 كم شمال غرب أبها",
+   "about": "تحت القلاع مخازن منحوتة في الصخر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%A7%D8%B9%20%D8%A3%D8%A8%D9%88%20%D9%86%D9%82%D8%B7%D8%A9%20%D9%81%D9%8A%20%D8%B7%D8%A8%D8%A8%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/abha-forts.html",
+   "geo": [
+    18.36,
+    42.42
+   ]
+  },
+  {
+   "id": "miski",
+   "name": "قرية المسقي",
+   "area": "33 كم جنوب أبها",
+   "about": "21 ممرًا مسقوفًا بين البيوت، طولها معًا 398 مترًا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D9%82%D9%8A%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/stone-villages.html",
+   "geo": [
+    18.05,
+    42.71
+   ]
+  },
+  {
+   "id": "yanfa",
+   "name": "قرية آل ينفع",
+   "area": "تمنية، نحو 40 كم جنوب أبها",
+   "about": "سبع آبار متجاورة في صخرة واحدة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A2%D9%84%20%D9%8A%D9%86%D9%81%D8%B9%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/stone-villages.html",
+   "note": "الموسم الأخير انتهى في 31 أغسطس 2026، ولم نجد ساعات لبقية السنة",
+   "geo": [
+    17.99,
+    42.74
+   ]
+  },
+  {
+   "id": "khalaf",
+   "name": "قرية آل خلف",
+   "area": "سراة عبيدة، 120 كم من أبها",
+   "about": "17 مبنى وسطح واحد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A2%D9%84%20%D8%AE%D9%84%D9%81%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/stone-villages.html",
+   "geo": [
+    18.08,
+    43.13
+   ]
+  },
+  {
+   "id": "faraa",
+   "name": "الفرعاء ودلغان: متنزه الأمير سلطان",
+   "area": "30 كم جنوب شرق أبها",
+   "about": "متنزه بلا سور، يمتد أبعد مما تتوقع",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%81%D8%B1%D8%B9%D8%A7%D8%A1%20%D9%88%D8%AF%D9%84%D8%BA%D8%A7%D9%86%3A%20%D9%85%D8%AA%D9%86%D8%B2%D9%87%20%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%20%D8%B3%D9%84%D8%B7%D8%A7%D9%86%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/habala.html",
+   "geo": [
+    18.031439,
+    42.72218
+   ]
+  },
+  {
+   "id": "habala",
+   "name": "الحبلة",
+   "area": "أكثر من 50 كم جنوب شرق أبها",
+   "about": "قرية كان بابها حبلًا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%AD%D8%A8%D9%84%D8%A9%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/habala.html",
+   "note": "خبر في 2 يوليو 2026 وصف التلفريك وهو يعمل، ولم نجد ساعات ولا جدولًا للشتاء",
+   "geo": [
+    18.0302,
+    42.854813
+   ]
+  },
+  {
+   "id": "jarash",
+   "name": "موقع جرش الأثري",
+   "area": "أحد رفيدة، 30 كم شرق أبها",
+   "about": "مدينة على طريق البخور كانت تصنع المنجنيق",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%88%D9%82%D8%B9%20%D8%AC%D8%B1%D8%B4%20%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/khamis-mushait.html",
+   "geo": [
+    18.17,
+    42.84
+   ]
+  },
+  {
+   "id": "muhayil",
+   "name": "سوق محايل عسير",
+   "area": "محايل، تهامة عسير",
+   "about": "كان سبتًا واحدًا وصار كل يوم",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D9%85%D8%AD%D8%A7%D9%8A%D9%84%20%D8%B9%D8%B3%D9%8A%D8%B1%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/muhayil.html",
+   "note": "من الفجر إلى منتصف الليل بحسب موقع اكتشف عسير",
+   "geo": [
+    18.55,
+    42.05
+   ]
+  },
+  {
+   "id": "tanomah",
+   "name": "جبال تنومة وشلالاتها",
+   "area": "تنومة، 119 كم شمال أبها",
+   "about": "جبل أملس وفوقه مسجد قديم",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D8%A7%D9%84%20%D8%AA%D9%86%D9%88%D9%85%D8%A9%20%D9%88%D8%B4%D9%84%D8%A7%D9%84%D8%A7%D8%AA%D9%87%D8%A7%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/namas-tanomah.html",
+   "geo": [
+    18.93,
+    42.17
+   ]
+  },
+  {
+   "id": "asabla",
+   "name": "قصور العسابلة ومتحف النماص",
+   "area": "وسط النماص القديم",
+   "about": "7 قصور عمرها أكثر من 300 سنة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D9%88%D8%B1%20%D8%A7%D9%84%D8%B9%D8%B3%D8%A7%D8%A8%D9%84%D8%A9%20%D9%88%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D9%86%D9%85%D8%A7%D8%B5%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/namas-tanomah.html",
+   "geo": [
+    19.12,
+    42.13
+   ]
+  },
+  {
+   "id": "hadarat",
+   "name": "قصر الحضارات (قصر المقر)",
+   "area": "النماص",
+   "about": "رجل واحد وبناء أخذ 27 سنة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A7%D8%AA%20%28%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D9%85%D9%82%D8%B1%29%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/namas-tanomah.html",
+   "geo": [
+    19.1,
+    42.15
+   ]
+  },
+  {
+   "id": "coast",
+   "name": "ساحل عسير وجزيرة كدمبل",
+   "area": "البرك والقحمة والحريضة، نحو 160 كم من أبها",
+   "about": "عسير لها بحر وجزيرة بركانية",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D8%A7%D8%AD%D9%84%20%D8%B9%D8%B3%D9%8A%D8%B1%20%D9%88%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9%20%D9%83%D8%AF%D9%85%D8%A8%D9%84%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/asir-coast.html",
+   "geo": [
+    17.891607,
+    41.69463
+   ]
+  },
+  {
+   "id": "fahd-dam",
+   "name": "سد الملك فهد في بيشة",
+   "area": "40 كم جنوب غرب بيشة",
+   "about": "بحيرة طولها 18 كيلومترًا في وادي بيشة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D8%AF%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D9%81%D9%87%D8%AF%20%D9%81%D9%8A%20%D8%A8%D9%8A%D8%B4%D8%A9%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/landmarks.html",
+   "geo": [
+    19.72,
+    42.48
+   ]
+  },
+  {
+   "id": "souq-thulatha",
+   "name": "سوق الثلاثاء",
+   "area": "المفتاحة، وسط أبها",
+   "about": "رجع يفتح في ديسمبر 2026 بعد تجديده",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/landmarks.html",
+   "geo": [
+    18.2145,
+    42.5015
+   ]
+  },
+  {
+   "id": "bab-turath",
+   "name": "باب التراث",
+   "area": "طريق الملك عبدالعزيز، المفتاحة",
+   "about": "تطلب وتدفع عند الباب، ثم تفصخ جزمتك وتجلس على الأرض حول حوش مشجّر وصحن واحد يجمعكم. الجريش والسليق ومظبي الدجاج هي الأشهر، ولحم الحاشي طري.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%20%D8%A3%D8%A8%D9%87%D8%A7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "hisn-abha",
+   "name": "حصن أبها التراثي",
+   "area": "وسط أبها",
+   "about": "جنب الجسر العثماني القديم، ومتحف عسير الإقليمي على نحو 400 متر. يُعرف بحساء اللحم واللبن الريفي، ويزدحم في موسم السياحة حتى يوصل الانتظار ساعتين.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AD%D8%B5%D9%86%20%D8%A3%D8%A8%D9%87%D8%A7%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "ali-ramzi",
+   "name": "حنيذ علي رمزي",
+   "area": "شارع الملك سعود، المفتاحة",
+   "about": "اسم معروف في أبها للحنيذ، ومعه مندي ومظبي. عليه زحمة وطابور، فتعال بدري.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AD%D9%86%D9%8A%D8%B0%20%D8%B9%D9%84%D9%8A%20%D8%B1%D9%85%D8%B2%D9%8A%20%D8%A3%D8%A8%D9%87%D8%A7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "sadaf",
+   "name": "سدف",
+   "area": "حي الشرفية، أبها",
+   "about": "أكل تراثي مكوناته من مزارع عسير، بلمسة حديثة. اطلب العريكة والكبدة ومعها كرك، وفيه جلسات داخل وبرّا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B3%D8%AF%D9%81%20%D8%A3%D8%A8%D9%87%D8%A7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "tannour-soudah",
+   "name": "نجد لخبز التنور المحشي",
+   "area": "عقبة السماء، طريق السودة",
+   "about": "وقفة الطريق إلى السودة: خبز ميفا بالجبن يطلع من التنور، وكرك معه.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%86%D8%AC%D8%AF%20%D9%84%D8%AE%D8%A8%D8%B2%20%D8%A7%D9%84%D8%AA%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%85%D8%AD%D8%B4%D9%8A%20%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A9",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "umm-salem",
+   "name": "مطبخ أم سالم للأكلات الشعبية",
+   "area": "السودة",
+   "about": "مطبخ شعبي فوق في السودة. عنده عريكة، وخبز بالجبن والعسل، ومكرونة باللحم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A8%D8%AE%20%D8%A7%D9%85%20%D8%B3%D8%A7%D9%84%D9%85%20%D9%84%D9%84%D8%A3%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A9%20%D8%A3%D8%A8%D9%87%D8%A7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "mihanith-sufrah",
+   "name": "محانذ سفرة",
+   "area": "حي الطبجية، أبها",
+   "about": "للحنيذ مع إيدام مشكّل من الفرن. قسم العوائل فوق درج متعب، فانتبه إذا معك كبير سن.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A7%D8%B9%D9%85%20%D9%85%D8%B7%D8%A7%D8%A8%D8%AE%20%D9%85%D8%AD%D8%A7%D9%86%D8%B0%20%D8%B3%D9%81%D8%B1%D8%A9%20%D8%A3%D8%A8%D9%87%D8%A7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "areesh",
+   "name": "العريش",
+   "area": "طريق الملك عبدالعزيز، المفتاحة",
+   "about": "فطور شعبي بطابع تراثي على مشية من شارع الفن. الفول والشكشوكة العدنية والخبز الطازج أول ما ينطلب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D8%B4%20%D8%A3%D8%A8%D9%87%D8%A7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "samari",
+   "name": "سماري",
+   "area": "طريق الملك عبدالعزيز، حي الوردتين",
+   "about": "شكله مأخوذ من البيوت العسيرية القديمة. شاي على الجمر مع سمبوسة دجاج ومنقوشة، والجلسة فيه تطول.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%85%D8%A7%D8%B1%D9%8A%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A3%D8%A8%D9%87%D8%A7%20%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D8%AA%D9%8A%D9%86",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "dakkat-shay",
+   "name": "دكة شاي",
+   "area": "طريق الأمير سعد بن عبدالرحمن الأول، أبها",
+   "about": "يقدم الشاي بأعشاب المنطقة، ومعه خبز تنور جنوبي وسمبوسة. المكان بسيط ودافئ.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D9%83%D8%A9%20%D8%B4%D8%A7%D9%8A%20%D8%A3%D8%A8%D9%87%D8%A7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "wazzab",
+   "name": "وزاب كافيه",
+   "area": "طريق المية عند تقاطع المطار، أبها",
+   "about": "الوزاب نبتة عطرية تنحط في الشاي، ومنها جاء اسم المقهى. مع الشاي اطلب خبز القرص بالجبن، والخدمة ذاتية وأسعاره معقولة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%88%D8%B2%D8%A7%D8%A8%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A3%D8%A8%D9%87%D8%A7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "fog-coffee",
+   "name": "فوغ كوفي",
+   "area": "المدينة العالية، أبها",
+   "about": "تشرب قهوتك والجبال قدامك، وكثيرًا ما يغطيها الضباب. عندهم قهوة مختصة وكوكيز وتشيز كيك بالتمر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Fog%20Coffee%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A%D8%A9%20%D8%A3%D8%A8%D9%87%D8%A7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "joy-venue",
+   "name": "جوي فينيو",
+   "area": "حي الضباب، أبها",
+   "about": "تراس مفتوح ما قدامه إلا الجبال المنحدرة إلى تهامة. عليه رسم دخول يُخصم من الفاتورة (ذُكر 35 و50 ريالًا في 2026). روح له نهارًا وخذ جاكيت، والإطلالة أقوى من الأكل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Joy%20Venue%20%D8%AC%D9%88%D9%8A%20%D9%81%D9%8A%D9%86%D9%8A%D9%88%20%D8%A3%D8%A8%D9%87%D8%A7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "qullah",
+   "name": "قُلة",
+   "area": "حي الوصايف، أبها",
+   "about": "فطور سعودي وعربي ومخبوزات على إطلالة جبلية هادئة. يناسب أول يوم لك في أبها.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%84%D8%A9%20%D8%A3%D8%A8%D9%87%D8%A7%20%D9%81%D8%B7%D9%88%D8%B1",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "majlis-khaleeji",
+   "name": "المجلس الخليجي",
+   "area": "حي الصفا، أبها",
+   "about": "ديكوره على شكل المجالس القديمة. المقلوبة والمجبوس أشهر أطباقه، وينفع لجمعة العائلة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3%20%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A%20%D8%A3%D8%A8%D9%87%D8%A7%20%D8%A7%D9%84%D8%B5%D9%81%D8%A7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "abha-turathi",
+   "name": "مطعم أبها التراثي الشعبي",
+   "area": "حي الطبجية، أبها",
+   "about": "مطعم شعبي سعره خفيف للفطور والعشاء. المقلقل والنواشف مع خبز التنور هي اللي يذكرها زواره.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D8%A8%D9%87%D8%A7%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%20%D8%A7%D9%84%D8%B7%D8%A8%D8%AC%D9%8A%D8%A9",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "nash",
+   "name": "ناش",
+   "area": "طريق الملك فهد، حي المحالة، أبها",
+   "about": "ديكور ريفي عسيري يحبه المصورون. اللاتيه وكيك العسل أشهر ما فيه، وعنده فطور.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D9%86%D8%A7%D8%B4%20%D8%A3%D8%A8%D9%87%D8%A7%20%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%84%D8%A9",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "mil",
+   "name": "ملء",
+   "area": "شارع خالد الفيصل، حي الخالدية، أبها",
+   "about": "جلسته كأنها بيت، وفوقه شرفة تطل على المدينة، وأحلى وقتها الغروب. حلاه يُصنع كل يوم، وجرّب الشوكولاتة الساخنة إذا برد الجو.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D9%85%D9%84%D8%A1%20MIL%20%D8%A3%D8%A8%D9%87%D8%A7%20%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D8%AF%D9%8A%D8%A9",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "karamna",
+   "name": "كرمنا",
+   "area": "سكاي فيلج، أبها",
+   "about": "أبها كلها أنوار تحتك في الليل، من التراس أو من الزجاج الكبير. كبسة دجاج ومقبلات لبنانية وكنافة بالقشطة، والحساب يوصل 200 إلى 300 ريال للشخص.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%83%D8%B1%D9%85%D9%86%D8%A7%20%D8%B3%D9%83%D8%A7%D9%8A%20%D9%81%D9%8A%D9%84%D8%AC%20%D8%A3%D8%A8%D9%87%D8%A7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "butter-bakery",
+   "name": "بتر بيكري",
+   "area": "حي الشفاء، أبها",
+   "about": "ثلاثة أدوار وحديقة، وتراسه على صف من أشجار الجاكرندا. دانش بالكريمة والتوت مع قهوة يمنية مقطّرة باردة، وفي موسم الجاكرندا تصير أكوابه بنفسجية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Butter%20Bakery%20%D8%A8%D8%AA%D8%B1%20%D8%A8%D9%8A%D9%83%D8%B1%D9%8A%20%D8%A3%D8%A8%D9%87%D8%A7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "khawater",
+   "name": "خواطر",
+   "area": "طريق الملك فهد، حي المنهل، أبها",
+   "about": "نصه مقهى ونصه معرض لوحات. فيه ركن رسم للصغار والكبار، فالعيال ينشغلون وأنت تشرب قهوتك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D8%AE%D9%88%D8%A7%D8%B7%D8%B1%20%D8%A3%D8%A8%D9%87%D8%A7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "nawah",
+   "name": "نواة",
+   "area": "حي المروج، أبها",
+   "about": "يستضيف بين فترة وفترة فعاليات ثقافية وفنية، فشوف جدوله قبل تروح. وعنده جلسات في الهواء الطلق.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D9%86%D9%88%D8%A7%D8%A9%20%D8%A3%D8%A8%D9%87%D8%A7%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%AC",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "shandal",
+   "name": "شندل",
+   "area": "حي الوردتين، أبها",
+   "about": "وسط أرض خضراء تشبه المزرعة، وديكوره من البيوت الحجازية القديمة. مطبخه حجازي وخليجي، والكباب والحمص أشهر أطباقه.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B4%D9%86%D8%AF%D9%84%20%D8%A3%D8%A8%D9%87%D8%A7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "kove",
+   "name": "كوف",
+   "area": "الروضة، حي المطار، أبها",
+   "about": "مقهى صغير بجو جنوبي دافئ، بنّه يمني وحلاه البيكان مشهور. قريب من المطار إذا عندك وقت قبل رحلتك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D9%83%D9%88%D9%81%20%D8%A3%D8%A8%D9%87%D8%A7%20%D8%AD%D9%8A%20%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B1",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "sahab-park",
+   "name": "مطعم وقهوة منتزه السحاب",
+   "area": "السودة",
+   "about": "مطعم كبسات ومحل قهوة داخل المنتزه، والمنظر على قمم السودة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%86%D8%AA%D8%B2%D9%87%20%D8%A7%D9%84%D8%B3%D8%AD%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A9%20%D8%A3%D8%A8%D9%87%D8%A7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "cello",
+   "name": "تشيلو فيراندا",
+   "area": "أبها الجديدة",
+   "about": "على طرف الجبل، تشوف منه المدينة والسد وبحيرته وجبال عسير دفعة وحدة. مطبخه إيطالي، واللازانيا أضمن طلب، والحساب 150 إلى 250 ريالًا للشخص.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Cello%20Veranda%20%D8%A3%D8%A8%D9%87%D8%A7%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "mallah",
+   "name": "حنيذ ملة",
+   "area": "حي السد، خميس مشيط، وله فروع في أحد رفيدة وحي المحالة بأبها",
+   "about": "حنيذ تيس، ودجاج يتدخن 4 ساعات، وفخذ غنم يتدخن 8 ساعات. كمّلها بلبن القرية ومرسة جيزانية، ومعها عسل بلدي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%86%D9%8A%D8%B0%20%D9%85%D9%84%D8%A9%20%D8%AE%D9%85%D9%8A%D8%B3%20%D9%85%D8%B4%D9%8A%D8%B7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "areeka-qasim",
+   "name": "عريكة عم قاسم",
+   "area": "خميس مشيط وأحد رفيدة",
+   "about": "العريكة هنا بالقشطة والجبن والعسل، من 10 إلى 25 ريالًا. ومعها مطبق ومعصوب وفول وكبدة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D8%B1%D9%8A%D9%83%D8%A9%20%D8%B9%D9%85%20%D9%82%D8%A7%D8%B3%D9%85%20%D8%A3%D8%AD%D8%AF%20%D8%B1%D9%81%D9%8A%D8%AF%D8%A9",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "w-roastery",
+   "name": "دبليو",
+   "area": "طريق الملك فهد، حي حجلة، خميس مشيط",
+   "about": "زحمته دليل عليه. يبيع بنًا جيدًا بسعر معقول، ومعه مخبوزات فرنسية، وطابعه سعودي دافئ.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AD%D9%85%D8%B5%D8%A9%20%D9%88%D9%85%D9%82%D9%87%D9%89%20%D8%AF%D8%A8%D9%84%D9%8A%D9%88%20W%20%D8%AE%D9%85%D9%8A%D8%B3%20%D9%85%D8%B4%D9%8A%D8%B7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "musha",
+   "name": "موشى كافيه ومطعم",
+   "area": "طريق المدينة العسكرية، أحد رفيدة",
+   "about": "عليه أكثر من 1800 تقييم في قوقل. الفطور العربي هو اللي ينصحون به، وفيه برقر وجلسات خارجية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%88%D8%B4%D9%89%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D9%88%D9%85%D8%B7%D8%B9%D9%85%20%D8%A3%D8%AD%D8%AF%20%D8%B1%D9%81%D9%8A%D8%AF%D8%A9",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "tolie",
+   "name": "تولي",
+   "area": "طريق الأمير سلطان، حي السد، خميس مشيط",
+   "about": "على سطح مجمع في الدور الثالث، تحت فوانيس تركية ملونة، والمدينة قدامك في الليل. ريش غنم وكباب ومزة وشاي بالنعناع.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AA%D9%88%D9%84%D9%8A%20%D8%AE%D9%85%D9%8A%D8%B3%20%D9%85%D8%B4%D9%8A%D8%B7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "thamina",
+   "name": "ثمينة للقهوة المختصة",
+   "area": "حي الضيافة، خميس مشيط",
+   "about": "هادئ ويصلح للقراءة، وجلساته داخل وبرّا. يمدحون ترحيب أهله قبل قهوتهم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AB%D9%85%D9%8A%D9%86%D8%A9%20%D9%84%D9%84%D9%82%D9%87%D9%88%D8%A9%20%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%B5%D8%A9%20%D8%AE%D9%85%D9%8A%D8%B3%20%D9%85%D8%B4%D9%8A%D8%B7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "forehand400",
+   "name": "فورهاندرد 400",
+   "area": "طريق الأمير سلطان، خميس مشيط",
+   "about": "يفتح للعصر والسهرة، وفوقه شرفة. الكورتادو واللاتيه والشاي المثلج أكثر ما يطلبه زبائنه.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%88%D8%B1%D9%87%D8%A7%D9%86%D8%AF%D8%B1%D8%AF%20400%20%D9%84%D9%84%D9%82%D9%87%D9%88%D8%A9%20%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%B5%D8%A9%20%D8%AE%D9%85%D9%8A%D8%B3%20%D9%85%D8%B4%D9%8A%D8%B7",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "honey-cottage",
+   "name": "كوخ العسل",
+   "area": "رجال ألمع، على تلة قرب القرية التراثية",
+   "about": "بيت نحّال صار مزارًا، فيه خلايا وأدوات قديمة ومقهى قهوة مختصة. الدخول 20 ريالًا، وبعشرة ريالات زيادة تذوق حتى 40 نوع عسل. طريقه شديد الانحدار ويصعب وقت المطر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D8%AE%20%D8%A7%D9%84%D8%B9%D8%B3%D9%84%20%D8%B1%D8%AC%D8%A7%D9%84%20%D8%A3%D9%84%D9%85%D8%B9",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "dakkah-reefiyah",
+   "name": "الدكة الريفية",
+   "area": "وادي خرار، رجال ألمع",
+   "about": "جلسات مظللة تطل على الوادي، على نحو 200 متر من كوخ العسل. الزوار يمدحون قهوة اليوم والكوكيز ومشروب الكركديه. يفتح من الخميس إلى السبت فقط، من 2:30 إلى 8:30 مساءً، فتأكد قبل المشوار.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%AF%D9%83%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D9%81%D9%8A%D8%A9%20%D8%B1%D8%AC%D8%A7%D9%84%20%D8%A3%D9%84%D9%85%D8%B9",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "almaa-coffee-farms",
+   "name": "جولة مزارع البن",
+   "area": "مزارع رجال ألمع، بحجز مسبق مع دليل",
+   "about": "تشوف البن على شجره، تشارك في القطف وتذوقه في المزرعة. الجولة 3 ساعات ومعها توصيل ومشروبات وأكل خفيف، والأسعار تبدأ من فوق ألف ريال فقارن قبل الحجز. المحافظة فيها 286 مزرعة بن حسب أرقام 2025.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%A8%D9%86%20%D8%B1%D8%AC%D8%A7%D9%84%20%D8%A3%D9%84%D9%85%D8%B9",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "muhayil-market",
+   "name": "سوق محايل الشعبي",
+   "area": "وسط محايل عسير",
+   "about": "بدأ سوقًا ليوم السبت، واليوم يفتح كل الأسبوع من الصباح الباكر إلى منتصف الليل. ذق خبز الخمير والحلبة والحنيذ، وخذ معك سمنًا وعسلًا وكاديًا. أهل السراة ينزلون له في الشتاء.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%20%D9%85%D8%AD%D8%A7%D9%8A%D9%84%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/muhayil.html"
+  },
+  {
+   "id": "ali-hanash",
+   "name": "محانذ علي حنش",
+   "area": "طريق الملك عبدالله، محايل عسير",
+   "about": "من المحانذ التي كثرت عنها مراجعات الأهالي والزوار، ويقدم المندي والأكلات الشعبية. والحنيذ في محايل صنعة يتوارثها الشباب، يُطهى على حطب المرخ والسلع ويُرش بملح خشن.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A7%D8%A8%D8%AE%20%D9%88%D9%85%D8%AD%D8%A7%D9%86%D8%B0%20%D8%B9%D9%84%D9%8A%20%D8%AD%D9%86%D8%B4%20%D9%85%D8%AD%D8%A7%D9%8A%D9%84%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "abu-nasser",
+   "name": "محانذ أبو ناصر",
+   "area": "طريق المعارض، محايل عسير",
+   "about": "خيار ثانٍ للحنيذ والمندي في محايل، يستقبل العائلات. اسأل عن وقت خروج اللحم من المحنذ قبل أن تروح.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AD%D8%A7%D9%86%D8%B0%20%D8%A3%D8%A8%D9%88%20%D9%86%D8%A7%D8%B5%D8%B1%20%D9%85%D8%AD%D8%A7%D9%8A%D9%84%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "jumat-rabiah",
+   "name": "سوق جمعة ربيعة",
+   "area": "ضفاف وادي يبه، محافظة بارق",
+   "about": "اسمه جمعة وموعده الخميس. يطبخون الحنيذ في تنور حجري تحت الأرض، وفيه جلسات شعبية وأدوات قديمة، وقرب الظهر تبدأ حلقة الأغنام.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%AC%D9%85%D8%B9%D8%A9%20%D8%B1%D8%A8%D9%8A%D8%B9%D8%A9%20%D8%A8%D8%A7%D8%B1%D9%82",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "majardah-monday",
+   "name": "سوق الاثنين",
+   "area": "وسط المجاردة",
+   "about": "كل يوم اثنين، وعمره أكثر من 400 سنة حسب صحيفة أحوال. في رمضان يشتغل طول الشهر، وتلقى الحنيذ التهامي والكوارع والخمير والمطبق جنب بعض.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D8%B1%D8%AF%D8%A9",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "ghosn-farm",
+   "name": "مزرعة غصن الريفية",
+   "area": "المجاردة",
+   "about": "مزرعة تستقبل الزوار في موسم الشتاء، فيها أشجار نادرة وطيور ومطاعم ومقاهٍ وجلسات. آخر خبر وجدناه عنها من شتاء 2024، فتأكد أنها فاتحة قبل ما تنزل لها.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D8%BA%D8%B5%D9%86%20%D8%A7%D9%84%D8%B1%D9%8A%D9%81%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D8%B1%D8%AF%D8%A9",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "zadna-farm-cafe",
+   "name": "فارم كافي (مزارع زادنا)",
+   "area": "داخل مزارع زادنا، تنومة",
+   "about": "قهوة ومشروبات وحلا وسط مزرعة بدل شارع. وقفة هادية بين زيارة وزيارة في تنومة، وتصلح مع العيال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D8%A7%D8%B1%D9%85%20%D9%83%D8%A7%D9%81%D9%8A%20%D9%85%D8%B2%D8%A7%D8%B1%D8%B9%20%D8%B2%D8%A7%D8%AF%D9%86%D8%A7%20%D8%AA%D9%86%D9%88%D9%85%D8%A9",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "zad-alawwaleen",
+   "name": "زاد الأولين",
+   "area": "طريق الملك فيصل، تنومة",
+   "about": "مطعم أكلات شعبية من مطبخ عسير، على الطريق الرئيسي وسط تنومة. القائمة غير منشورة في الصفحة، فاسأل عن طبق اليوم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B2%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%8A%D9%86%20%D9%84%D9%84%D8%A3%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9%20%D8%AA%D9%86%D9%88%D9%85%D8%A9",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "fog-walkway",
+   "name": "مقاهي ممشى الضباب",
+   "area": "حي المطل، النماص",
+   "about": "ممشى على جانبيه مقاهٍ ومحلات أكل، والضباب يمر بين الجلسات. يزدحم في الصيف ومواقفه قليلة، فتعال بدري وخذ جاكيتًا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%85%D8%B4%D9%89%20%D8%A7%D9%84%D8%B6%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D9%86%D9%85%D8%A7%D8%B5",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "namas-tuesday",
+   "name": "سوق الثلاثاء",
+   "area": "وسط النماص",
+   "about": "كان اسمه سوق ابن مدحان، وعمره أكثر من 200 سنة. مفتوح كل يوم، لكن الثلاثاء يومه الحقيقي: سمن وعسل وقمح وريحان وكادي، وأكلات شعبية تذوقها وأنت تمشي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%20%D8%A7%D9%84%D9%86%D9%85%D8%A7%D8%B5",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "makhmakhah",
+   "name": "شاهي مخمخة",
+   "area": "النماص",
+   "about": "شاهي على الجمر، رشحه فريق ثمانية في رحلتهم بين تنومة والنماص. جربه بعد مشوار ممشى الضباب والجو بارد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D9%87%D9%8A%20%D9%85%D8%AE%D9%85%D8%AE%D8%A9%20%D8%A7%D9%84%D9%86%D9%85%D8%A7%D8%B5",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "dafa-alkhaima",
+   "name": "دفا الخيمة",
+   "area": "النماص",
+   "about": "مطعم بإطلالة من الجبل على تهامة، ومن ترشيحات ثمانية في النماص. إذا كان الجو صافيًا فاطلب جلسة على جهة المطل قبل الغروب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AF%D9%81%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%20%D8%A7%D9%84%D9%86%D9%85%D8%A7%D8%B5",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "al-omda",
+   "name": "مطعم العمدة",
+   "area": "النماص",
+   "about": "أطباق سعودية شعبية في مكان على الطراز التراثي، ويناسب العائلات. مذكور في صفحة النماص بمنصة اكتشف عسير.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%B9%D9%85%D8%AF%D8%A9%20%D8%A7%D9%84%D9%86%D9%85%D8%A7%D8%B5",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "bisha-dates",
+   "name": "سوق التمور المركزي",
+   "area": "بيشة",
+   "about": "دخله أكثر من 400 طن تمر في خمسة أيام من موسم 2026. اسأل عن الصفري، تمر بيشة المعروف، والموسم أواخر الصيف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%AA%D9%85%D9%88%D8%B1%20%D8%A8%D9%8A%D8%B4%D8%A9",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "tarh-albahr",
+   "name": "طرح البحر",
+   "area": "البرك، على ساحل عسير",
+   "about": "مطعم متخصص في السمك والمأكولات البحرية داخل مدينة البرك. المدينة نفسها فيها مرفأ صيد، من أربعة مرافئ على ساحل عسير.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B7%D8%B1%D8%AD%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%20%D9%84%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D9%83%20%D8%A7%D9%84%D8%A8%D8%B1%D9%83",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "naseem-shati",
+   "name": "ديوانية نسيم الشاطئ",
+   "area": "قرب البحر، البرك",
+   "about": "ديوانية شعبية يجتمع فيها أهل البرك على القهوة والشاي في الهواء الطلق. تصلح بعد وجبة سمك وقبل طريق الرجعة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D9%8A%D8%A9%20%D9%86%D8%B3%D9%8A%D9%85%20%D8%A7%D9%84%D8%B4%D8%A7%D8%B7%D8%A6%20%D8%A7%D9%84%D8%A8%D8%B1%D9%83",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "huraydah-front",
+   "name": "مطاعم واجهة الحريضة",
+   "area": "واجهة الحريضة البحرية",
+   "about": "مطاعم ومقاهٍ على كورنيش فيه أكثر من 90 جلسة عائلية وعربات تنقلك بين أطرافه. شتاؤها معتدل، وهذا موسمها.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%88%D8%A7%D8%AC%D9%87%D8%A9%20%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%B6%D8%A9%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9%20%D8%B9%D8%B3%D9%8A%D8%B1",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "dhahran-thursday",
+   "name": "سوق الخميس",
+   "area": "ظهران الجنوب",
+   "about": "سوق شعبي يقوم كل خميس، ورجع نشاطه في 2026 بعد ما رصفت البلدية طرقه وأنارته ونظمت مواقفه. اجمع بينه وبين البلدة التراثية القديمة في نفس المشوار.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%20%D8%B8%D9%87%D8%B1%D8%A7%D9%86%20%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "mulberry-farm",
+   "name": "مزرعة التوت",
+   "area": "محافظة أحد رفيدة",
+   "about": "أكثر من 5000 شجرة توت أسود، تقطف بيدك وتذوق من الشجرة. يبيع صاحبها صالح العمري المربى والعصير والآيس كريم، وذروتها في الصيف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AA%D9%88%D8%AA%20%D8%A3%D8%AD%D8%AF%20%D8%B1%D9%81%D9%8A%D8%AF%D8%A9",
+   "page": "https://asir.naifalduraywish.com/eat.html"
+  }
+ ]
+}
