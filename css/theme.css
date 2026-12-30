@@ -78,3 +78,6 @@
 .film.sq figure{width:min(66vw,330px)}.film.sq img{aspect-ratio:4/5}
 .ch img[src*="n-tour-card"]{object-position:50% 4%}
 @media(prefers-reduced-motion:reduce){.fog i{animation:none}.sc[aria-expanded=true]::before,.sc[aria-expanded=true]::after{visibility:hidden}}
+
+/* الواجهة على الكمبيوتر: العنوان لا يدفع النص خارج الشاشة */
+@media(min-width:900px){.hero h1{font-size:min(24vw,350px)}}
