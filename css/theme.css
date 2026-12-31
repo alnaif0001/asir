@@ -81,3 +81,5 @@
 
 /* الواجهة على الكمبيوتر: العنوان لا يدفع النص خارج الشاشة */
 @media(min-width:900px){.hero h1{font-size:min(24vw,350px)}}
+/* الجوال الصغير: كلمة عسير كاملة */
+@media(max-width:480px){.hero h1{font-size:min(150px,38vw)}}
