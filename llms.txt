@@ -57,3 +57,4 @@
 - [رحلتك](https://asir.naifalduraywish.com/trip.html): خطة على مقاسك
 - [الجولة](https://asir.naifalduraywish.com/tour.html): مجسم الأرض بارتفاعها
 - [عن الدليل](https://asir.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور
+- [سياسة الموقع](https://asir.naifalduraywish.com/policy.html): موقع شخصي مستقل، والخصوصية، وطلب التصحيح أو الحذف
